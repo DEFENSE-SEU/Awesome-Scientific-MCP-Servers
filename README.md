@@ -108,6 +108,8 @@ The following categories are based on the classification from [nature.com](https
 * **omop_mcp**: Model Context Protocol (MCP) server for mapping clinical terminology to Observational Medical Outcomes Partnership (OMOP) concepts using Large Language Models (LLMs). [code](https://github.com/OHNLP/omop_mcp) [paper](https://arxiv.org/abs/2509.03828)
 
 ### Scientific community and society
+- **NeoMundi Measurement**: Measure model responses for behavioral AI research and inspect signal availability and provenance via MCP. [code](https://github.com/neomundi-io/neomundi-measurement-mcp) [MCPB](https://github.com/neomundi-io/neomundi-measurement-mcp/releases/latest)
+
 
 
 ---
