@@ -75,6 +75,8 @@ The following categories are based on the classification from [nature.com](https
 
 ### Physical sciences
 
+* **Dual Water Tank MCP**: Fits a lithium-ion cell model to voltage–capacity curves and electrode open-circuit potentials to study battery aging. [code](https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp)
+* **EIS ECM DRT MCP**: Fits equivalent circuit models and computes the distribution of relaxation times from battery electrochemical impedance spectra. [code](https://github.com/ZidingWang/EIS-Analysis-mcp)
 * **IO Aerospace**: A Model Context Protocol (MCP) server for aerospace and astrodynamics calculations, providing tools for celestial body ephemeris, orbital mechanics, and space mission analysis. [code](https://github.com/IO-Aerospace-software-engineering/mcp-server) [mcp](https://mcp.io-aerospace.org/sse)
 * **OpenFOAM MCP Server**: OpenFOAM Model Context Protocol server with advanced AI capabilities including Socratic questioning, context engineering, and expert-level error resolution. [code](https://github.com/webworn/openfoam-mcp-server) 
 
